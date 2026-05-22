@@ -1,2 +1,11 @@
-# fast-unit-converter-util
-A simple unit converter project
+# Unit Converter
+
+Convert between different units of measurement.
+
+Crafted by Casey
+
+## Usage
+
+```
+python converter.py
+```
